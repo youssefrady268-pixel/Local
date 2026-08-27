@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق الشات الاحترافي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شاشة تسجيل الدخول / إنشاء حساب -->
+    <div id="auth-screen" class="screen">
+        <div class="auth-card">
+            <h2>تسجيل الدخول / إنشاء حساب</h2>
+            <input type="text" id="auth-name" placeholder="الاسم الكامل">
+            <input type="email" id="auth-email" placeholder="البريد الإلكتروني">
+            <input type="password" id="auth-password" placeholder="كلمة المرور">
+            <input type="text" id="auth-phone" placeholder="رقم التليفون (اختياري)">
+            <button id="login-btn">دخول</button>
+            <button id="register-btn">إنشاء حساب جديد</button>
+            <button id="google-login-btn" class="google-btn">الدخول بواسطة جوجل</button>
+        </div>
+    </div>
+
+    <!-- شاشة تطبيق الشات الرئيسية -->
+    <div id="chat-screen" class="screen" style="display: none;">
+        <div class="sidebar">
+            <div class="user-profile">
+                <span id="current-username">اسم المستخدم</span>
+                <button id="logout-btn">تسجيل خروج</button>
+            </div>
+            <!-- خانة البحث عن الناس بأرقامهم أو أسمائهم -->
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="ابحث برقم التليفون أو الاسم...">
+            </div>
+            <div id="users-list" class="users-list">
+                <!-- قائمة المستخدمين أو نتائج البحث تظهر هنا -->
+            </div>
+        </div>
+
+        <div class="chat-main">
+            <div class="chat-header">
+                <h3 id="chat-with-title">اختر شخصاً للبدء بالمحادثة</h3>
+            </div>
+            <div id="messages" class="chat-messages"></div>
+            <div class="chat-input" id="chat-input-area" style="display: none;">
+                <input type="text" id="messageInput" placeholder="اكتب رسالتك...">
+                <button id="sendBtn">إرسال</button>
+            </div>
+        </div>
+    </div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
